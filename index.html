@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Countersign — Chancelor Connor Schreiber</title>
+<meta name="description" content="Countersign contact card: Decision Packages that carry their receipts; website accessibility audits for public agencies. Federal Way, Washington.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+  :root {
+    --bg: #f6f7fa; --surface: #ffffff; --fg: #15192b; --muted: #5b6273;
+    --accent: #1e2761; --accent-fg: #ffffff; --line: #d9dde8; --tint: #e9edf7;
+    --display: "Bitter", Georgia, "Times New Roman", serif;
+    --body: "Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1220; --surface: #181c2e; --fg: #eef0f6; --muted: #a3a9bb;
+      --accent: #aab4ea; --accent-fg: #0f1220; --line: #2b3048; --tint: #202540; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.5;
+         padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+         padding-top: 28px; padding-bottom: 48px; }
+  main { max-width: 560px; margin: 0 auto; display: grid; gap: 22px; }
+  .brand { font-family: var(--display); font-weight: 700; letter-spacing: 0.08em; font-size: 15px; color: var(--accent); text-transform: uppercase; }
+  .tag { color: var(--muted); font-size: 15px; margin-top: 2px; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1.15; margin: 0; }
+  .role { color: var(--muted); font-size: 16px; margin-top: 4px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; display: grid; gap: 14px; }
+  .email { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .email a { font-size: 17px; color: var(--accent); word-break: break-all; }
+  .actions { display: grid; gap: 10px; grid-template-columns: 1fr; }
+  @media (min-width: 480px) { .actions { grid-template-columns: 1fr 1fr; } }
+  button, .btn { font: 600 16px var(--body); border-radius: 10px; padding: 13px 16px; cursor: pointer; text-decoration: none;
+                 display: inline-flex; justify-content: center; align-items: center; gap: 8px; min-width: 0; border: 1px solid var(--accent); }
+  .primary { background: var(--accent); color: var(--accent-fg); }
+  .secondary { background: transparent; color: var(--accent); }
+  .small { font-size: 14px; padding: 8px 12px; border-radius: 8px; }
+  button:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .note { color: var(--muted); font-size: 14px; min-height: 1.2em; }
+  h2 { font-family: var(--display); font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; font-weight: 700; }
+  p { margin: 0; max-width: 62ch; }
+  ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+  li { max-width: 60ch; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; font-size: 15px; }
+  dt { color: var(--muted); } dd { margin: 0; font-variant-numeric: tabular-nums; min-width: 0; overflow-wrap: anywhere; }
+  footer { color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">Countersign</div>
+    <div class="tag">Decision Packages that carry their receipts</div>
+  </header>
+
+  <section class="card" aria-labelledby="who">
+    <div>
+      <h1 id="who">Chancelor Connor Schreiber</h1>
+      <div class="role">Owner and Principal Investigator · Federal Way, Washington</div>
+    </div>
+    <div class="email">
+      <a href="mailto:cconnorss90@gmail.com">cconnorss90@gmail.com</a>
+      <button class="secondary small" id="copy" type="button">Copy email</button>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="Chancelor-Schreiber-Countersign.vcf" download="Chancelor-Schreiber-Countersign.vcf">Save my contact</a>
+      <a class="btn secondary" id="capstmt" href="#" >Capability statement (PDF)</a>
+    </div>
+    <div class="note" id="note" aria-live="polite"></div>
+  </section>
+
+  <section>
+    <h2>What we do</h2>
+    <p>Countersign builds governed AI pipelines whose output can be defended after the fact. The rule the platform enforces in code: no AI output counts until it carries evidence, has survived independent review, and has been signed by a named person.</p>
+  </section>
+
+  <section>
+    <h2>Ask me about</h2>
+    <ul>
+      <li><strong>Decision Packages</strong> for acquisition and installation trade studies: every objective, option, constraint and assumption is a typed object with its source attached; the package is reviewed by two independent AI reviewers, signed by a person, and re-run in an afternoon when an input changes.</li>
+      <li><strong>Website accessibility audits</strong> against WCAG 2.2 AA: every finding mapped to a criterion with a screenshot, the offending code and a fix. A clean pass is reported as a clean pass.</li>
+      <li><strong>Evidence-backed AI governance</strong> for any workflow where someone has to sign: evidence rule, two-vendor review, hash-chained ledger, human sign-off.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Company data</h2>
+    <dl>
+      <dt>Legal name</dt><dd>Chancelor Connor Schreiber (sole proprietorship)</dd>
+      <dt>UEI</dt><dd>G77KX3AA2KR9</dd>
+      <dt>CAGE</dt><dd>25R00</dd>
+      <dt>NAICS</dt><dd>541511, 541512, 541519</dd>
+      <dt>PSC</dt><dd>DJ01, DA01</dd>
+      <dt>SAM.gov</dt><dd>Active, all awards</dd>
+      <dt>Size</dt><dd>Small business; no set-aside certifications</dd>
+    </dl>
+  </section>
+
+  <footer>Army SBIR Phase I proposal under evaluation (topic ARM26BX06-NV012). This page holds no Federal contract information.</footer>
+</main>
+
+<script>
+(function () {
+  var note = document.getElementById("note");
+  function say(t) { note.textContent = t; }
+  document.getElementById("copy").addEventListener("click", function () {
+    var text = "cconnorss90@gmail.com";
+    try { navigator.clipboard.writeText(text).then(function(){ say("Email copied."); }, function(){ say("Long-press the address to copy it."); }); }
+    catch (e) { say("Long-press the address to copy it."); }
+  });
+  // The one-page capability statement, embedded so this page has no other dependency.
+  var PDF_B64 = "JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtT2JsaXF1ZSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjMgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Db250ZW50cyA5IDAgUiAvTWVkaWFCb3ggWyAwIDAgNjEyIDc5MiBdIC9QYXJlbnQgOCAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNiAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDggMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago3IDAgb2JqCjw8Ci9BdXRob3IgKENoYW5jZWxvciBDb25ub3IgU2NocmVpYmVyKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMTAyMTQ1ODU0KzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMTAyMTQ1ODU0KzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKFwodW5zcGVjaWZpZWRcKSkgL1RpdGxlIChDb3VudGVyc2lnbiBDYXBhYmlsaXR5IFN0YXRlbWVudCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgNSAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggNDA1NQo+PgpzdHJlYW0KR2IhI14+PnNRQSg0UF5aVHIwSmdNSV5TZTUubXNnI0Y6czkwTS9qRFhlS1EnRUtpa0QwLF9sZGFvKSM2TmRRTy06MXFbZCE8bUlScWFmb0xTS2xoM19RUmhVSE5AWD4xXFVQTlMoUzpAL1hiRjRbYjohVClwTFNFblxOTUJDajJAc2YhQEhKalRRTDFiZF5pKWFCdUAhWDNQb0I+MEtScUJcSVg1Z1s7PkRoL05YOVJsK0R1WCM0aU8pV2ciSDNyaGotM0coLURRVW1cVmEnV2FzVVdOL25vJl8wZHJRXSI+ZDU4VnRcIidKS1pDPVRRaCh0SzBkOzFoZkRRQWI4Wk5bW1BVLlBlOGNtNms6XjhATE5CYis9UEQlRjNZKylBZDxJKUctcVFncEE5QGlnT25LSkMpX1xpazNNNGMzVyInUVloJ1MkL2hoU1lmTktZOmwzcSpha2ctYktlKiZDcGJpdVhrY2BSZko3NkU/ZkVIbDhNLV4haC9fdDhZQ3BOWFJgRVk0OG84UHNVZ2NyQDY+ZzdsUHJoLFUqcCNfQVNuUUA8SmxqYCRNQ2cnbCgpXC47W1Nhb21yKSdbWF9XWG1OTXJtZD4pZF4rLj9IVUhwMDkpay9ocTFWODBLQDlrUzdYLlgpciUqJiY4aUIvXGJpOWRAczkwa0J0VFczYmgpOkdvMyVXNWhkSjAmP2RAOWdLL0dHLjlXNzM/TjE6PE8sYElIKkVZWW0qLDVtNC0uaT0tTjtgU2RXN2VlYGxOaDRnYSgrYCk7OWdaRy5kaXQhYD1RRSs8aUNoTkEqTzchY2lbMS9SOGdWMio2UTtaPGNzKzpSTF50IlFBXVZNdCtiIiQzNyRIYE5CaD5uL00oZDppMSxUVyJbclFPTEwhRFIpTTBiREk9S1RNNjJSRkdAXVlaSmFsJzFeV0AzMWpGJkpiTSs9JC9fKTE8cjMtaSxTbyM2bTdsbidYPFhUKDVXOkY7Yj4mPFVyRzxOVjhwdThEZyotOjw5KlYzQUk/P0ZBQWo1X2xlQmcnRj5MUUo5bCRWQ0c8PCI8QiNjQ08/OF5XckIjQEMzbTlcKzRLTlRlQ20ja09FSywwdUY7Qjw9OlNYaiNQSFtkOlhOcDAkN3BkLVlULU9WP1NiWnFGJFA7RT5bKDJsLS48Ojk9UjAiblh1MzRoRDNrLl85V0wqPmJaKDJcal0vajAlOkdtU1BEL1NMW1hxJkxkUyIkUiZqLkw5WC5iWDVRZVspUFQ9O2dhL0huMk87KXJvNGp1LEc6SVkjNWxCJm5MPC1eOC8vViwrUllFVydndHVBQS1uMm5aI3BbdVpNUT1WT2FkUjZgSltxYUxRYS1bJzBka0ZmP2s4JSVUYF0vWiklJyIoKlNMT2dsOE09R21MK3A9Xy06TzJJQTZNVmdEK3RhSmcxaiotWWolIUNLbS9VNEpWNWhWdGFCJE4yPnI2aF81bWlAcmxzczEjcyUiQ2ZvSS9gSFVfPlNUUjRwa0h1cmwkdCFEKSFdPURRcUVMWzRpcXFDMmB1ZXUhJypEbCdWRCpHNzVMI1s2KWZmV0xgcjlEO0E5NlxnMHFFU0AwNFtFIm5dJE0+cXI8TU8tLDw+KFpENjtZPi1zV0lmRmdHQihVTWs5c1hvQWkoZCJCbiFKV1RSWT4uLFpMTGptI2RZR0Y1cjx1cWQ/Y0ZiJ1gzOkUkNUQ8Q2AmIVAoLUgqKSxZXTw7WWdEPmQ1Om8xTHFZIWVsN0pGW19mOShlKzBoWEomREsuJU1MOGxxPkNXKWI6SmhRLSdCOXFjTFc4bCJhclhhRnRcUmdsMCVaRWFIV2w7SW87T0YhY0RLQ3RmW29ycGVOQUU5bSNbWT1WcCwiTnJTJCxlJDhQVV07KShvJVZOblhBNTYwa1RDQklZIi9HYC9cT1wpayxDJCtJRDY2bDY7P2BhWEVoPS4uanVdQ2o6QGtBNys5IzUsPWoqXk1MXE9pMSI9Tj1kJFhLLmczYjlobSM4YDkhazRuL2hUVldkRVYlI1NXLCI+QyJAUltAOFZVcmQ1NWxZIzxGRGk2LW5eTC11XWUmZDByUSleVUsjNVBVT0NGSWNVJGQ7REwoKHFCXS4nZSQ0ZEYibyVOQkE0P29SNzRRNGBPLy0oTy1dR28kaSNOOkxrRDExPi9UTVoyb2YzOE1yMTBdNUc8bTNoLStSQjkxXWNWUVYlZDVKL2NqJ1ZbY0xuSiwkYUFYMC1fSkYmZmgnMyI2cShHYydAMnRPUnNrJzomMSRaNWkqckU0WSZDI29PIStiOGs7KG9VanJtO0FlO0ZIJClsWTlWJFxPcldoNiJWK0NPKiIhO0RBbG1nJ19sIVRMaS5hRlIzV2ZsSm4tRCsjZ1klNWVdcC45YVM6JEI1U0NvMSQ6dSZQQWpdWCtKNzUxVmRDQ2JTMylRNjZwSFdvSGNlYTNeTUxga0lrJ3IzQF9nKFByLT4xMFBCSVdFRT9wOVdpZGNAVVFpcU8tU2RuPC5HX1NXJDpcO2xNIyVUISMzTC8rIVJBVTxbbklHWEAobSRwVSdwMDFFMnRyZT4sZXNPSCktJT1BMj1vNjRlQWIrMGxcLWFrcyk6MTJKJ2EnOl5MY2JKLUUuSTs3Xj9WWXI4VDYqVT9nIWpqcCFKZl4zP20wcU1YXjJvQU1LWFJGXjIuJGtta15vJDlyJzZYYXAkWytzUmZMMjIqaGpGXF0vX1dhVlxXXmcsSGlCTWJEOzlORkNvPlkzcko/QWJkUi0kKyRGZSNBIU0rcDU/LHFLWW47K21fVkc8cGJec2tpPU1RbTRpWjNKXFNgdFtJcUEuQmguJFErNTFQa1ZhYTFTYCxjMUtiZShobGgqJT47YFRhOUtRJ1hqdHElXTd1MzlrTkAuOm5TMDk2ZHBwME9lX1BcO1FkaSo8Sj1SbSw3PiQ/Y0YtTExqP2kmcmY6WnE5Qy5Hb0lZU1FKbVMraS1yPENtUWdEPTkwMVBWIUNBKyFdZSc1ckFaLjU0NFEpUVUsW0E8Vk1KQF8hQ0pEallXb00sPEJEMXFSU3AvSXQsLjgyaS5mYjJBKE1oS003Lm9HSjJaTzNbNko6RkAsW28hXWo/JF9lUExQUy1EbihnLD1qZE9bNFVBdGlqSTZDK2ZxczcyIVpoVWRwZ0cnUj1ePURJUWozZSRVTnJvOllFJkYhOF9wdGJTXUBCSUBrbDxgL0EoJCJFXVcuTExeZCduQChBNXJAXDtHRF00XVxxNClfaEQ+NGZfJEs2RzlSb15VVyVHQEFYXTI1Sj5URC0yZVJtJzZoJF9XbUZPckhQcl8kYjFKJFBqZGJpb2tDbURSPEBSZF41Kk5SOkpKY3VYUyQ3VlUsKGJpMi9KMGdtMiVQZ2YyUkEhZC08Omw2W1ZTQFsxWCtXRFdfQUJZZ1lXR19ybiZKZkBuJlYzU0BWXi9IXTwiRiZyJCtiWTtUJDVSQmhjY18qR2IqNitaLWc7VyMtNj5FOTtNTGw7UidIcVhAYihQZUVLVW5cOFZdI1RnXW45UDddP0hbWF8rS0k8XzExcGhoMXFPLl48IzxzKlBxVi5fcG41MVs/JjhsZj9yK2kyVHIpVmFRQCc7cFdJSixmNilQMSUtaShRW3VcSl5kKFM0bzJjSmtdXF9iRHRlIVg8PSpFUydPN3JoRSJdIipcPnBGb1dDcEk8Ly1aXm5vIjpMKWRpbU0iayNTVFVXTTBQVltbWCVeaUYsZGVBK1JiSTJnZWltLEBSQFhyaEQnQDNzU1kiWjppR3JuPTlRSz0lWU5MNztFLF9tUGReOSZzcVgmSHNxdDV1NzdXLiJeaVUvJWVAQj8hYk5KciM2Ry9xJGVSSkNzMWNUM1s/IzZWUlk+aSY1Mm9mU05yXW9nPzJULlAkV2FnTElSXj1pZ2BnWHRuQG51azRQXk5FcGpXKEkhaUQsQUZpOWZxXktqKDEiWUQjQHJzQlU/IUZzJ15ULytEdS9JbE0jc2hqXGh0ND4xXVg4LD4jaGUqVzxFOiwwKDxlVjk1VDpSPldpUCM9SlBNLltyVzknT2dwXkpqLzVgR1Bva1dqUk5CWTVHZEkuWDJmZ25AJV87LToiKysmLmBaUCJPNHQ0QDUjMF9LR2N0JitqMTYpcm9aTTVaKFpRJ00wb2tSL2doRSw4XDFZZSdFaC48Q050OUJFJWElZkY+L19tQm8/Zz1CKHJeKCZCdDZKVj8vTmc9NSQ3cEsqOi0sK2JKJ0k2NC5QXTtwbWczQT5BXXFcNTRXMlpLZ0Y6NTgqVUpXTVFJYUgpRiUpU1FcdCEyLHN0SUchKDNxZEQhUDMrJD9KbC1icW8iISphJkdFIl5MbXUwNUtYPGdQOTdqTjpHM0BHLUM/NTNNbG1HZSdbNzJEVT1gcTklTnE/NHNhXDw4OElObDdDNyx1a3AsUnM/KDRsZjhtRChyb2AnV3QsVmVcKWRETDoyQGhJcFojWmxoVTY7ZFd1KE9ZYlNhKT0jK1wiYltpPDJfMl0wVF1cZkBsQCc9STxKTUBUI3R0ISlxbGxVSWsoX1ZIQl9haG5dcjc5QSJRNkpMPyEmbXEvJjFKZjMjOj5Yb0N0Pm5IZilwWCYtaS04Kk8+NmFgXixNTGAwV3AtMVhkRVc+RyZaOz9UVTpNJ0FYY1o6M2gjZUAyUU1kYTo6Y1YoWTVBRFYtVlE3aWI1bylgJkRsNlJaI183OnM7NUpfY2JZVzdnJiEkcUtWU0ReOGw3KCdORz5vYEwyNUhMISFNLnBJTiFidUM6QW1xMy4tVWRsTWIjJjQuWydlYFJJX1gqSWZeXTE8Zl1sZlA4TEJVX0xraUdzYis6dVxaaCNFZD5YNiUwUms+QT1XazZrPTFpVVNnaz40R0dnUTFbQjE6RE84NFJxU0lpSThdOE1OOTlsKmFFL2RTcDE2QWNqbSh1az8mVTAuSEM5T1NVMXQqYy5DQVBJXmgtNTw2bFFFNm0uNlxGRFBbX1dxUms9M2YwNyM/cHVJJyZPIlxvc14/UElCRUspQkJELEZVb2NjZ1tcTixnMjc7VGo3VkZPbmVrLVImOT0uLGFFTE5xQlpeOzgvNV9lXipEY1kkXVhkJEtATDsjY1o/X2MrXG47WGJHKUVjVSdvYFljX2JMPm1oZSdAPidUZlgwMWomJD5lLmNiQ2Bra3FqTVRBPGRyYkhwT1ZFQkRGQjhRMUlec0JWQ1dVVT8lQWVja0c2akhwISJQdUtqNW9SYj5HVnNXTSc9Wi42L2NsLy8qKUxAUkptYUdRYT85M3MjbnFEbUpYXCYrLz9tcV9yUzJeIV1DNURQVm9YcVJpTG0tWkRAPms5bio8RG9AYUNcQVspdD9zTEBzYiw/Qk9IKVcxYmlCTiUxJGpsfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMAowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDExMiAwMDAwMCBuIAowMDAwMDAwMjE5IDAwMDAwIG4gCjAwMDAwMDAzMzEgMDAwMDAgbiAKMDAwMDAwMDQ0NiAwMDAwMCBuIAowMDAwMDAwNjM5IDAwMDAwIG4gCjAwMDAwMDA3MDcgMDAwMDAgbiAKMDAwMDAwMTAxOSAwMDAwMCBuIAowMDAwMDAxMDc4IDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDViY2FjZTkzNmVmZTFkMWQ5ZjVlNjQ2M2FkZDgwZTIxPjw1YmNhY2U5MzZlZmUxZDFkOWY1ZTY0NjNhZGQ4MGUyMT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNyAwIFIKL1Jvb3QgNiAwIFIKL1NpemUgMTAKPj4Kc3RhcnR4cmVmCjUyMjQKJSVFT0YK";
+  var a = document.getElementById("capstmt");
+  try {
+    var bin = atob(PDF_B64), len = bin.length, bytes = new Uint8Array(len);
+    for (var i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+    var url = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
+    a.href = url; a.target = "_blank"; a.rel = "noopener";
+  } catch (e) {
+    a.href = "data:application/pdf;base64," + PDF_B64; a.download = "Countersign-Capability-Statement.pdf";
+  }
+})();
+</script>
+</body>
+</html>
