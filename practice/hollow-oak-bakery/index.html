@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Hollow Oak Bakery: fresh bread and cakes</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #222222;
+    background: #FFFFFF;
+  }
+  .practice {
+    margin: 0;
+    padding: 8px 16px;
+    background: #FFF3E0;
+    color: #222222;
+    font-weight: bold;
+  }
+  header, main, footer {
+    padding: 16px 24px;
+  }
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0 0;
+  }
+  nav li {
+    display: inline;
+    margin-right: 16px;
+  }
+  a {
+    color: #5A3E1B;
+  }
+  .faint {
+    color: #A3A3A3;
+  }
+  label {
+    display: block;
+    margin-top: 12px;
+  }
+  input {
+    font-size: 18px;
+    padding: 4px;
+  }
+  .go {
+    width: 40px;
+    height: 32px;
+    border: 1px solid #5A3E1B;
+    background: #FFFFFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10h10M10 5l5 5-5 5' stroke='%235A3E1B' stroke-width='2' fill='none'/%3E%3C/svg%3E") center no-repeat;
+  }
+  footer {
+    border-top: 1px solid #5A3E1B;
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="practice">Practice page. It has accessibility barriers on purpose, to test our scanner. Countersign.</p>
+  <a href="#top"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18' fill='%235A3E1B'/%3E%3C/svg%3E" width="40" height="40" alt=""></a>
+  <nav>
+    <ul>
+      <li><a href="#bread">Our bread</a></li>
+      <li><a href="#cakes">Order a cake</a></li>
+      <li><a href="#visit">Visit the bakery</a></li>
+      <li><a href="#news">Get our newsletter</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="top">
+  <h1>Hollow Oak Bakery</h1>
+  <p>We bake bread, pastries and cakes by hand every morning, in small batches.</p>
+
+  <h2 id="bread">Our bread</h2>
+  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 60'%3E%3Cellipse cx='60' cy='34' rx='54' ry='22' fill='%23C58B4A'/%3E%3Crect x='6' y='52' width='108' height='6' fill='%235A3E1B'/%3E%3C/svg%3E" width="240" height="120" alt="A round loaf of sourdough bread on a wooden board">
+  <p>Our sourdough rises for two days before it goes in the oven.</p>
+  <p class="faint">Loaves sell out early on Saturdays, so come before ten.</p>
+
+  <h2 id="cakes">Order a cake</h2>
+  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'%3E%3Crect x='20' y='30' width='80' height='40' fill='%23F2D7B6'/%3E%3Crect x='20' y='26' width='80' height='8' fill='%235A3E1B'/%3E%3Crect x='58' y='10' width='4' height='16' fill='%23C58B4A'/%3E%3C/svg%3E" width="240" height="160">
+  <p>Birthday and wedding cakes need one week's notice.</p>
+  <form action="#cakes" method="get">
+    <label for="cake-name">Your name</label>
+    <input type="text" id="cake-name" name="name" autocomplete="name">
+    <p><button type="submit">Ask about a cake</button></p>
+  </form>
+
+  <h2 id="visit">Visit the bakery</h2>
+  <p>Open Tuesday to Sunday, 7 in the morning to 2 in the afternoon.</p>
+
+  <h2 id="news">Get our newsletter</h2>
+  <p>One short email a month with the new bakes.</p>
+  <form action="#news" method="get">
+    <input type="email" name="email">
+    <button type="submit" class="go"></button>
+  </form>
+</main>
+<footer>
+  <p>Hollow Oak Bakery is a made-up business on a practice page.</p>
+  <p><a href="#top">Back to the top of the page</a></p>
+</footer>
+</body>
+</html>
