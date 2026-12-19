@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" style="--rowpad: 4.68px">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=850">
+<meta name="robots" content="noindex">
+<title>Countersign Capability Statement, December 2026</title>
+<meta name="author" content="Chancelor Connor Schreiber">
+<meta name="description" content="One-page capability statement for Countersign, the product brand of the sole proprietorship Chancelor Connor Schreiber.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+@page { size: 8.5in 11in; margin: 0; }
+:root { --rowpad: 2.6pt; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { width: 8.5in; height: 11in; font-family: 'Source Sans 3', Helvetica, Arial, sans-serif;
+  font-size: 9.2pt; line-height: 1.34; color: #15192b; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; display: flex; flex-direction: column; }
+p { margin: 0; }
+p, li, td { text-wrap: pretty; }
+.nw { white-space: nowrap; }
+.plain li { text-wrap: balance; }
+
+/* header: the name, then the hook, then what the reader gets */
+header { background: #1e2761; color: #ffffff; padding: 0.2in 0.5in 0.18in; }
+.toprow { display: flex; justify-content: space-between; align-items: center; }
+.brand { font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 14.5pt; letter-spacing: 0.16em; text-transform: uppercase; line-height: 1; margin: 0; }
+.doc { display: flex; align-items: center; gap: 8pt; font-size: 8.6pt; color: #dfe4f6; white-space: nowrap; }
+.doc .doclabel { font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 8.6pt; letter-spacing: 0.1em; text-transform: uppercase; color: #ffffff; }
+.doc .sep { color: #8f9bd0; }
+.doc .draft { text-transform: uppercase; border: 1px solid #dfe4f6; border-radius: 3pt; padding: 0.5pt 6pt 1pt; font-weight: 700; letter-spacing: 0.1em; font-size: 7.2pt; color: #ffffff; }
+.hook { font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 21.5pt; line-height: 1.12; letter-spacing: -0.005em; margin: 8.5pt 0 0; }
+.subline { font-size: 11.4pt; line-height: 1.3; margin: 5pt 0 0; color: #e6eaf8; }
+
+/* how it works: five steps across the page, as an ordered list */
+.steps { background: #eef1f9; padding: 6.5pt 0.5in 7.5pt; }
+.steps h2 { border-bottom: 0; padding-bottom: 0; margin: 0 0 4pt; }
+.steps ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 14pt; }
+.steps li { position: relative; font-size: 8.5pt; line-height: 1.3; text-wrap: balance; }
+.steps .head { display: flex; align-items: center; gap: 5pt; margin: 0 0 1.5pt; }
+.steps .num { flex: none; width: 15pt; height: 15pt; border-radius: 50%; background: #1e2761; color: #ffffff;
+  font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 8.8pt; line-height: 15pt; text-align: center; }
+.steps .verb { font-weight: 700; font-size: 10pt; line-height: 15pt; color: #1e2761; }
+.steps li:not(:last-child)::after { content: ''; position: absolute; right: -9.5pt; top: 3.5pt;
+  border-left: 5pt solid #9aa3c7; border-top: 4pt solid transparent; border-bottom: 4pt solid transparent; }
+
+main { flex: 1; display: grid; grid-template-columns: 4.58in 2.68in; column-gap: 0.24in; padding: 0.17in 0.5in 9pt; }
+main > div { display: flex; flex-direction: column; justify-content: space-between; }
+h2 { font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 8.9pt; letter-spacing: 0.09em; text-transform: uppercase; color: #1e2761; margin: 0 0 4.5pt; padding-bottom: 3pt; border-bottom: 1.1pt solid #1e2761; }
+section { margin: 0; }
+
+/* what you get */
+.get p { font-size: 9.7pt; line-height: 1.37; margin: 0 0 4.2pt; }
+.get p:last-child { margin-bottom: 0; }
+.get .lead { font-weight: 700; color: #1e2761; }
+
+.comp { margin: 0 0 5.4pt; }
+.comp:last-child { margin-bottom: 0; }
+.comphead { display: flex; flex-wrap: wrap; align-items: center; column-gap: 7pt; row-gap: 1pt; margin: 0 0 1.2pt; }
+h3 { font-size: 10pt; font-weight: 700; margin: 0; line-height: 1.25; color: #15192b; }
+.status { display: inline-block; font-size: 7.5pt; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #1e2761; background: #e9edf7; border-radius: 2.5pt; padding: 0.6pt 5pt 0.8pt; margin: 0; white-space: nowrap; }
+
+ul { margin: 0; padding: 0; list-style: none; }
+.intro { margin: 0 0 4.6pt; }
+.value li { margin: 0 0 4.4pt; padding-left: 10pt; position: relative; }
+.value li:last-child { margin-bottom: 0; }
+.value li::before, .plain li::before { content: ''; position: absolute; left: 0; top: 4.6pt; width: 4pt; height: 4pt; background: #1e2761; border-radius: 50%; }
+.value .lead { font-weight: 700; }
+.plain li { margin: 0 0 3.6pt; padding-left: 10pt; position: relative; }
+.plain li:last-child { margin-bottom: 0; }
+
+.side { font-size: 8.75pt; line-height: 1.34; }
+.side .forintro { margin: 0 0 4pt; }
+.panel { background: #e9edf7; border-radius: 5pt; padding: 8pt 8.5pt 8.5pt; margin: 0; }
+table.data { border-collapse: collapse; width: 100%; }
+table.data th { width: 1%; white-space: nowrap; text-align: left; vertical-align: top; font-weight: 700; color: #1e2761; padding: 0 7pt var(--rowpad) 0; }
+table.data td { vertical-align: top; padding: 0 0 var(--rowpad) 0; font-variant-numeric: tabular-nums; }
+table.data tr:last-child th, table.data tr:last-child td { padding-bottom: 0; }
+.mono { font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+
+footer { margin: 0 0.5in 0.27in; border-top: 1.1pt solid #1e2761; padding-top: 7pt; }
+.footrow { display: grid; grid-template-columns: auto 1fr auto; column-gap: 0.24in; align-items: start; }
+.contact { font-size: 9.4pt; line-height: 1.4; }
+.contacth { border-bottom: 0; padding-bottom: 0; margin: 0 0 2pt; }
+.contact .links { display: flex; align-items: baseline; gap: 6pt; }
+.contact .name { font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 11.5pt; color: #1e2761; line-height: 1.3; }
+.contact .dot { color: #4a5163; }
+.contact a { color: #1e2761; text-decoration: none; font-weight: 600; }
+.about { border-left: 1pt solid #c5cce3; padding-left: 0.2in; font-size: 8.4pt; line-height: 1.36; }
+.fineline { display: flex; justify-content: space-between; align-items: baseline; gap: 0.3in; margin-top: 5pt; }
+.fine { font-size: 7.6pt; color: #4a5163; line-height: 1.35; }
+.qr img { width: 0.74in; height: 0.74in; display: block; }
+
+.bar { display: none; }
+@media screen {
+  html { background: #e4e7f0; }
+  body { width: auto; height: auto; padding: 14px 0 30px; }
+  .bar { display: flex; justify-content: space-between; align-items: center; width: 8.5in; margin: 0 auto 10px; }
+  .bar a, .bar button { font: 600 10pt 'Source Sans 3', Helvetica, Arial, sans-serif; color: #1e2761; background: #ffffff;
+    border: 1px solid #1e2761; border-radius: 5pt; padding: 5pt 10pt; text-decoration: none; cursor: pointer; }
+  .bar a:focus-visible, .bar button:focus-visible, .contact a:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
+  .page { margin: 0 auto; background: #ffffff; box-shadow: 0 1px 10px rgba(21, 25, 43, 0.28); height: auto; min-height: 11in; }
+}
+.qr svg { width: 0.74in; height: 0.74in; display: block; }
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="This page"><a href="../">Contact card</a><button type="button" id="print">Print or save as PDF</button></nav>
+<div class="page">
+<header>
+  <div class="toprow">
+    <h1 class="brand">Countersign</h1>
+    <p class="doc"><span class="doclabel">Capability Statement</span><span class="sep">·</span><span>December 2026</span></p>
+  </div>
+  <p class="hook">A Decision Package instead of a slide deck.</p>
+  <p class="subline">A trade study you can sign, defend and re-run when the facts change.</p>
+</header>
+<section class='steps' aria-labelledby='steps-h'><h2 id='steps-h'>How a Decision Package works</h2><ol><li><span class='head'><span class='num'>1</span><span class='verb'>Ask</span></span>You bring the decision and what you know.</li><li><span class='head'><span class='num'>2</span><span class='verb'>Build</span></span>AI lays out the options, every number sourced.</li><li><span class='head'><span class='num'>3</span><span class='verb'>Challenge</span></span>Two independent AI reviewers try to break it.</li><li><span class='head'><span class='num'>4</span><span class='verb'>Sign</span></span>A named person answers objections and signs.</li><li><span class='head'><span class='num'>5</span><span class='verb'>Re-run</span></span>Facts change. <span class='nw'>Re-run</span> it and see what moved.</li></ol></section>
+<main>
+  <div>
+    <section class="get"><h2>What you get</h2><p><span class='lead'>We are building the machine the Army asked for.</span> It turns a big program decision (which engine, which supplier, upgrade or replace) into a Decision Package, in place of a stack of slide decks and spreadsheets. You still get a report anyone can read. Behind it sits proof of every source, review and signature.</p><p><span class='lead'>Where it stands.</span> The Decision Package is in development. The machinery under it has run since August 2026 and already sells its first product.</p></section>
+    <section><h2>Core competencies</h2><div class='comp'><div class='comphead'><h3>Decision Packages for acquisition trade studies</h3><p class='status'>In development · TRL 3–4</p></div><p>Built to turn a complex engineering or acquisition question into a structured, auditable package, and to save the time a team spends rebuilding a study when a fact changes. It does not replace the analysts. It takes the rework off their desks.</p></div><div class='comp'><div class='comphead'><h3>Website accessibility audits, WCAG 2.2 AA</h3><p class='status'>Scan on sale now · $99</p></div><p>A report a web team can act on: each finding mapped to a criterion, with the code at fault and the fix, and a screenshot wherever the element can be seen on the page.</p></div><div class='comp'><div class='comphead'><h3>Evidence-backed AI governance</h3><p class='status'>In production since Aug 2026</p></div><p>Human sign-off is the law here. Nothing counts until a named person signs it. That is the difference between this and typing a question into a chatbot. Under both products: evidence on every claim, two-vendor AI review and a hash-chained ledger.</p></div></section>
+    <section><h2>Differentiators</h2><ul class="value"><li><span class='lead'>Defensible after the fact.</span> Each recommendation links to its inputs, model versions, scoring and human approvals, for an inspector general, a GAO review or a protest.</li><li><span class='lead'>Open formats, no code to maintain.</span> Sold as commercially supported software.</li><li><span class='lead'>Tested on planted defects.</span> On Oct 12, 2026 the audit product surfaced all 10 <span class='nw'>(9 as findings,</span> 1 flagged for human review), with 0 findings on 3 clean pages.</li></ul></section>
+    <section><h2>Experience</h2><ul class="plain"><li>Governance platform in production since August 2026.</li><li>Accessibility scan on public sale since December 2026, with published terms, a privacy notice, and delivery in three business days or a refund.</li><li>Army SBIR <span class='nw'>Phase I</span> proposal submitted <span class='nw'>October 2026</span> <span class='nw'>(topic ARM26BX06-NV012).</span> <span class='nw'>Under evaluation.</span></li><li>No federal contracts to date.</li></ul></section>
+  </div>
+  <div class="side">
+    <div class="panel"><h2>Company data</h2><table class="data"><tbody><tr><th scope='row'>Legal name</th><td>Chancelor Connor Schreiber <span class='nw'>(sole proprietor)</span></td></tr><tr><th scope='row'>Founded</th><td>August 2026 · Federal Way, WA</td></tr><tr><th scope='row'>UEI</th><td class="mono">G77KX3AA2KR9</td></tr><tr><th scope='row'>CAGE</th><td class="mono">25R00</td></tr><tr><th scope='row'>SAM.gov</th><td>Active through <span class='nw'>Sep 30, 2027</span></td></tr><tr><th scope='row'>NAICS</th><td>541511 (primary), 541512, 541519</td></tr><tr><th scope='row'>PSC</th><td>DJ01, DA01</td></tr><tr><th scope='row'>Size</th><td>Small business, <span class='nw'>1 employee;</span> <span class='nw'>no SBA</span> certifications</td></tr><tr><th scope='row'>Ownership</th><td>Minority-owned, <span class='nw'>Black American-owned</span> <span class='nw'>(self-certified in SAM.gov)</span></td></tr><tr><th scope='row'>Cyber</th><td>SPRS access set up; CMMC <span class='nw'>Level 1</span> self-assessment in progress</td></tr><tr><th scope='row'>AI models</th><td>U.S.-hosted for government work</td></tr></tbody></table></div>
+    <section><h2>Who it is built for</h2><p class='forintro'>Specified first for Army ground vehicles. It can be reshaped for any decision someone has to sign.</p><ul class="plain"><li>Project and Product Managers, deputies and systems-engineering leads in PEO Ground Combat Systems and PEO CS&amp;CSS (Warren, Michigan), and DEVCOM GVSC</li><li>Public agencies, hospital districts and school districts (WCAG 2.2 AA)</li><li>Chief engineers and product-planning leads at truck and vehicle makers (dual use)</li></ul></section>
+    <section><h2>What we are looking for</h2><ul class="plain"><li>A conversation with the people who build trade studies in slide decks today</li><li>A pilot on one real decision</li><li>An introduction to your small business office</li></ul></section>
+  </div>
+</main>
+<footer>
+  <div class="footrow">
+    <div class="contact">
+      <h2 class="contacth">Contact</h2>
+      <p class="name">Chancelor Connor Schreiber</p>
+      <p>Owner and Principal Investigator</p>
+      <p class="links"><a href="mailto:cconnorss90@gmail.com">cconnorss90@gmail.com</a><span class="dot">·</span><a href="https://cconnorss.github.io/">cconnorss.github.io</a></p>
+    </div>
+    <div class='about'><h2 class='contacth'>From the owner</h2><p>I have managed accounts in Washington&#x27;s immunization registry (WAIIS) since 2018, and I am a Primary Vaccine Coordinator in county public health. There, the record has to be right and a named person signs for it. I built Countersign on that rule.</p></div>
+    <div class="qr"><svg role="img" aria-label="QR code that opens the Countersign contact card at cconnorss.github.io" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#1e2761" d="M2 2.5h7m2 0h1m5 0h1m1 0h2m1 0h1m1 0h7m-29 1h1m5 0h1m3 0h1m2 0h1m3 0h1m1 0h1m2 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h3m1 0h4m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m3 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h2m1 0h3m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m2 0h7m1 0h1m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h1m3 0h7m-19 1h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m3 0h4m1 0h2m1 0h1m-26 1h2m1 0h1m5 0h2m1 0h1m1 0h1m1 0h2m2 0h4m2 0h2m-24 1h2m2 0h1m2 0h1m1 0h2m2 0h1m1 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m4 0h1m1 0h1m1 0h2m1 0h3m2 0h1m3 0h1m1 0h3m1 0h2m-28 1h1m3 0h2m3 0h2m2 0h1m2 0h1m2 0h1m2 0h1m1 0h1m2 0h1m-29 1h6m3 0h1m2 0h2m1 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m-27 1h1m2 0h4m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h1m2 0h2m-29 1h2m2 0h2m3 0h4m2 0h3m1 0h1m2 0h2m1 0h1m-24 1h3m1 0h4m3 0h2m3 0h4m-22 1h1m3 0h2m1 0h1m1 0h5m2 0h3m3 0h3m1 0h1m1 0h1m-26 1h1m1 0h2m4 0h2m1 0h1m1 0h1m1 0h1m4 0h1m1 0h2m1 0h1m-27 1h1m2 0h1m4 0h1m1 0h2m3 0h1m1 0h2m4 0h1m1 0h2m-29 1h2m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m2 0h6m1 0h2m-21 1h1m1 0h1m1 0h1m2 0h6m3 0h1m1 0h3m-29 1h7m5 0h2m1 0h2m1 0h3m1 0h1m1 0h1m3 0h1m-29 1h1m5 0h1m2 0h1m2 0h2m2 0h1m2 0h2m3 0h2m-26 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h6m-25 1h1m1 0h3m1 0h1m6 0h1m3 0h2m4 0h1m1 0h1m1 0h1m-28 1h1m1 0h3m1 0h1m3 0h2m1 0h3m2 0h4m3 0h1m1 0h2m-29 1h1m5 0h1m1 0h2m1 0h3m1 0h4m1 0h4m1 0h1m1 0h2m-29 1h7m2 0h2m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m2 0h1"/></svg></div>
+  </div>
+  <div class="fineline"><p class="fine">Countersign is a product brand of the sole proprietor. This page holds no Federal contract information.</p><p class="fine">Scan the code for the contact card.</p></div>
+</footer>
+</div>
+<script>document.getElementById("print").addEventListener("click", function () { window.print(); });</script>
+</body>
+</html>
